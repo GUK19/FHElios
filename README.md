@@ -8,4 +8,5 @@
 
 ## References
 
-1. An homomorphic LWE based E-voting Scheme
+1. Helios: Web-based Open-Audit Voting - Ben Adida.
+2. An homomorphic LWE based E-voting Scheme - Ilaria Chillotti, Nicolas Gama, Mariya Georgieva, and Malika Izabachène.
