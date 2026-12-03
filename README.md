@@ -10,7 +10,7 @@
 
 1. Helios: Web-based Open-Audit Voting - Ben Adida.
 2. An homomorphic LWE based E-voting Scheme - Ilaria Chillotti, Nicolas Gama, Mariya Georgieva, and Malika Izabachène.
-3. Electing a University President using Open-Audit Voting: Analysis of real-world use of Helios - Ben Adida, Olivier de Marneffe, Olivier Pereira, Jean-Jacques Quisquater
-4. Privacy Preserving Electronic Scoring Scheme based on CKKS - Shangshang Chen, Yaqian Zhao, Ruyang Li, Xuelei Li, Jian Zhao, Kai Liu
-5. VoteAgain: A scalable coercion-resistant voting system - Wouter Lueks, Iñigo Querejeta-Azurmendi, Carmela Troncoso,
+3. Electing a University President using Open-Audit Voting: Analysis of real-world use of Helios - Ben Adida, Olivier de Marneffe, Olivier Pereira, Jean-Jacques Quisquater.
+4. Privacy Preserving Electronic Scoring Scheme based on CKKS - Shangshang Chen, Yaqian Zhao, Ruyang Li, Xuelei Li, Jian Zhao, Kai Liu.
+5. VoteAgain: A scalable coercion-resistant voting system - Wouter Lueks, Iñigo Querejeta-Azurmendi, Carmela Troncoso.
 6. [zkVoting](https://zkrypto.com/products/zkvoting) - ZKRYPTO.
