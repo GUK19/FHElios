@@ -1,5 +1,5 @@
-# FHElios
-
+<h1 align="center">FHElios</h1>
+<p align="center">Powered by Zama's TFHE-rs</p>
 
 - FHElios is an electronic voting system designed to ensure ballot privacy and verifiability using fully homomorphic encryption.
 - Each voter's choice is encrypted directly on the voting machine, and votes are tallied through homomorphic addition without decrypting individual ballots.
