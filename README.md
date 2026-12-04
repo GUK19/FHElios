@@ -13,4 +13,6 @@
 3. Electing a University President using Open-Audit Voting: Analysis of real-world use of Helios - Ben Adida, Olivier de Marneffe, Olivier Pereira, Jean-Jacques Quisquater.
 4. Privacy Preserving Electronic Scoring Scheme based on CKKS - Shangshang Chen, Yaqian Zhao, Ruyang Li, Xuelei Li, Jian Zhao, Kai Liu.
 5. VoteAgain: A scalable coercion-resistant voting system - Wouter Lueks, Iñigo Querejeta-Azurmendi, Carmela Troncoso.
-6. [zkVoting](https://zkrypto.com/products/zkvoting) - ZKRYPTO.
+6. How To Prove Yourself: Practical Solutions to Identification and Signature Problems - Amos Fiat, Adi Shamir. 
+7. Coercion-Resistant Electronic Elections - Ari Juels, Dario Catalano, Markus Jakobsson.
+8. [zkVoting](https://zkrypto.com/products/zkvoting) - ZKRYPTO.
