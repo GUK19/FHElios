@@ -11,11 +11,14 @@
 
 ## References
 
+0. Bootstrapping in FHEW-like Cryptosystems - D. Micciancio, Y. Polyakov.
 1. Helios: Web-based Open-Audit Voting - Ben Adida.
 2. An homomorphic LWE based E-voting Scheme - Ilaria Chillotti, Nicolas Gama, Mariya Georgieva, and Malika Izabachène.
 3. Electing a University President using Open-Audit Voting: Analysis of real-world use of Helios - Ben Adida, Olivier de Marneffe, Olivier Pereira, Jean-Jacques Quisquater.
-4. Privacy Preserving Electronic Scoring Scheme based on CKKS - Shangshang Chen, Yaqian Zhao, Ruyang Li, Xuelei Li, Jian Zhao, Kai Liu.
-5. VoteAgain: A scalable coercion-resistant voting system - Wouter Lueks, Iñigo Querejeta-Azurmendi, Carmela Troncoso.
-6. How To Prove Yourself: Practical Solutions to Identification and Signature Problems - Amos Fiat, Adi Shamir. 
+4. [TFHE Deep Dive](https://www.zama.org/post/tfhe-deep-dive-part-1) - Ilaria Chillotti.
+5. Improved Programmable Bootstrapping with Larger Precision and Efficient Arithmetic Circuits for TFHE - Ilaria Chillotti, Damien Ligier, Jean-Baptiste Orfila, Samuel Tap
+6. Privacy Preserving Electronic Scoring Scheme based on CKKS - Shangshang Chen, Yaqian Zhao, Ruyang Li, Xuelei Li, Jian Zhao, Kai Liu.
 7. Coercion-Resistant Electronic Elections - Ari Juels, Dario Catalano, Markus Jakobsson.
-8. [zkVoting](https://zkrypto.com/products/zkvoting) - ZKRYPTO.
+8. How To Prove Yourself: Practical Solutions to Identification and Signature Problems - Amos Fiat, Adi Shamir. 
+9. VoteAgain: A scalable coercion-resistant voting system - Wouter Lueks, Iñigo Querejeta-Azurmendi, Carmela Troncoso.
+10. [zkVoting](https://zkrypto.com/products/zkvoting) - ZKRYPTO.
